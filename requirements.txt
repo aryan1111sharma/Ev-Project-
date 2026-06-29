@@ -1,0 +1,19 @@
+# Core data & ML
+pandas>=3.0.1
+numpy>=2.4.3
+scikit-learn>=1.8.0
+shap>=0.51.0
+
+# Visualisation
+matplotlib>=3.10.8
+seaborn>=0.13.2
+plotly>=6.6.0
+
+# Dashboard
+streamlit>=1.56.0
+Pillow>=12.1.1
+
+# Report generation
+openpyxl>=3.1.5
+python-docx>=1.2.0
+fpdf2>=2.8.7

@@ -1,0 +1,38 @@
+=======================================================
+EV Charging Failure Diagnosis — Model Metrics
+Course: TEE7409 – AI System Design with Ethics | CA-03
+=======================================================
+
+Test Accuracy        : 0.9875  (98.75%)
+CV Mean Accuracy     : 0.9844
+CV Std               : 0.0074
+CV Scores (5-fold)   : [0.9948, 0.9844, 0.9792, 0.974, 0.9896]
+
+-------------------------------------------------------
+Full Classification Report:
+-------------------------------------------------------
+                       precision    recall  f1-score   support
+
+              Success       1.00      1.00      1.00        96
+Communication_Timeout       1.00      1.00      1.00        48
+   Vehicle_Side_Abort       0.93      1.00      0.97        43
+        Charger_Fault       1.00      0.90      0.95        29
+        Safety_Cutoff       1.00      1.00      1.00        24
+
+             accuracy                           0.99       240
+            macro avg       0.99      0.98      0.98       240
+         weighted avg       0.99      0.99      0.99       240
+
+-------------------------------------------------------
+Top 10 Features by Importance:
+-------------------------------------------------------
+   1. peak_current_A                  0.13452
+   2. timeout_count                   0.09141
+   3. peak_voltage_V                  0.08032
+   4. error_code_enc                  0.07736
+   5. meter_value_count               0.07551
+   6. session_duration_min            0.07234
+   7. init_latency_total_s            0.06686
+   8. stop_reason_enc                 0.06426
+   9. soc_delta                       0.05809
+  10. energy_delivered_kwh            0.04192
